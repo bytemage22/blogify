@@ -1,0 +1,67 @@
+.hero-section {
+  padding-top: 128px;
+  padding-bottom: 52px;
+  background: linear-gradient(#F1F1FE, #F7F1FD)
+}
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: self-start;
+  gap: 48px;
+}
+
+header {
+  display: flex;
+}
+
+h1 {
+  font-weight: 700;
+  font-size: 60px;
+  letter-spacing: -1.5px;
+}
+.inspire {
+  background: linear-gradient(#2528E1, #8524E5);
+  background-clip: text;
+  color: transparent;
+  margin-bottom: 24px;
+}
+
+p {
+  color: #6B7280;
+  font-size: 20px;
+  margin-bottom: 32px;
+}
+
+.explore-button,
+.get-started-button {
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+  border: none;
+}
+
+.button-container {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.explore-button {
+  display: flex;
+  padding: 12px 32px;
+  background: linear-gradient(90deg, #4346EF, #8524E5);
+  gap: 8px;
+}
+
+.get-started-button {
+  padding: 12px 34px;
+  background-color: #fff;
+  color: #0F1729;
+  padding: 10px 32px;
+  border: 2px solid #E5E7EB;
+}
+
+.link {
+  text-decoration: none;
+}

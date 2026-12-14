@@ -1,0 +1,49 @@
+.latest-posts-section {
+  background-color: #F3F4F64D;
+  padding-top: 128px;
+  padding-bottom: 128px;
+}
+
+.latest-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 49px;
+  justify-content: space-between;
+}
+
+.latest-header-left {
+  display: flex;
+  flex-direction: column;
+
+  h2 {
+    font-weight: bold;
+    font-size: 36px;
+    letter-spacing: -0.9px;
+    margin-bottom: 8px;
+  }
+
+  span {
+    color: #6B7280;
+    font-size: 18px;
+  }
+}
+
+.latest-post-card-container {
+  display: grid;
+  grid-template-columns: repeat(3, 384px);
+}
+
+.view-all {
+  background-color: #fff;
+  padding: 10px 24px;
+  color: #0F1729;
+  border: 2px solid #E5E7EB;
+}
+
+.posts-link {
+  gap: 8px;
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: #0F1729;
+}

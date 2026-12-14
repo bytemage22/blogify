@@ -1,0 +1,66 @@
+.content-section {
+  display: flex;
+  justify-content: center;
+}
+
+.post-content {
+  width: 832px;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+}
+
+.post-categ {
+  background-color: #4346EF;
+  color: white;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 2px 10px;
+  border-radius: 999px;
+  margin-bottom: 16px;
+}
+
+.title {
+  line-height: 60px;
+}
+
+.date-n-author {
+  display: flex;
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.author {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  
+  span {
+    font-size: 14px;
+    color: #6B7280;
+  }
+}
+
+.post-image {
+  margin-top: 32px;
+  margin-bottom: 32px;
+  border-bottom-left-radius: 16px;
+  border-bottom-right-radius: 16px;
+}
+
+article {
+  margin-bottom: 64px;
+
+  p {
+    font-size: 16px;
+    color: #0F1729;
+    margin: 0;
+  }
+
+  h2 {
+    font-weight: 600;
+    font-size: 30px;
+    line-height: 36px;
+    letter-spacing: -0.7px;
+  }
+}

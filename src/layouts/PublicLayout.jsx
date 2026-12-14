@@ -1,4 +1,4 @@
-import Navbar from '../components/Navbar';
+import Header from '../components/Header';
 import Footer from '../components/Footer';
 
 import { Outlet } from 'react-router-dom';
@@ -6,15 +6,13 @@ import { Outlet } from 'react-router-dom';
 function PublicLayout() {
   return (
     <>
-      <header>
-        <Navbar />
-      </header>
+      <Header />
+
       <main>
         <Outlet />
       </main>
-      <footer>
-        <Footer />
-      </footer>
+      
+      <Footer />
     </>
   )
 }

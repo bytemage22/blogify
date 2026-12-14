@@ -1,0 +1,25 @@
+.post-hero-section {
+  text-align: center;
+  padding-top: 96px;
+  padding-bottom: 96px;
+  background: linear-gradient(#F1F1FE, #F7F1FD);
+
+  h1 {
+    margin-bottom: 16px;
+  }
+
+  input {
+    margin-top: 32.5px;
+    padding: 15.5px 13px 15.5px 49px;
+    width: 576px;
+    border-radius: 10px;
+    border: 1px solid #E5E7EB;
+    outline: none;
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+  }
+  input::placeholder {
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+  }
+}

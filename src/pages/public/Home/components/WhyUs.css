@@ -1,0 +1,57 @@
+.why-us-section {
+  background-color: #fff;
+  padding: 128px 0;
+}
+
+.why-us {
+  text-align: center;
+}
+
+.why-title {
+  font-size: 36px;
+  margin-bottom: 16px;
+}
+
+.why-text {
+  font-size: 18px;
+  line-height: 28px;
+}
+
+.why-cards-container {
+  display: grid;
+  grid-template-columns: repeat(3, 384px);
+  gap: 32px;
+}
+
+.why-us-card {
+  border: 1px solid #E5E7EB;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  padding: 33px;
+  border-radius: 16px;
+}
+
+.why-icon {
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  background-color: #4346EF1A;
+  border-radius: 12px;
+  margin-bottom: 16px;
+}
+
+.why-card-title {
+  color: #0F1729;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.why-card-text {
+  color: #6B7280;
+  font-size: 16px;
+  text-align: left;
+  margin-top: 8.5px;
+  margin-bottom: 0;
+}

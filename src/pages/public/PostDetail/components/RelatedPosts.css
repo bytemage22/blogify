@@ -1,0 +1,23 @@
+.related-posts-section {
+  background-color: #F3F4F64D;
+  width: 100%;
+  padding-top: 64px;
+  padding-bottom: 64px;
+}
+
+.related-posts {
+  width: 100%;
+  max-width: 1088px;
+  margin: 0 auto;
+}
+
+h2 {
+  font-size: 36px;
+  color: #0F1729;
+}
+
+.related-posts-container {
+  display: grid;
+  margin-top: 33px;
+  grid-template-columns: repeat(2, 384px);
+}

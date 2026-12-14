@@ -1,4 +1,5 @@
 import { createBrowserRouter, RouterProvider } from "react-router-dom";
+import './components/styles/general.css';
 
 // layouts
 import PublicLayout from "./layouts/PublicLayout";
