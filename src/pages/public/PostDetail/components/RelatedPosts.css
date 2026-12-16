@@ -20,4 +20,5 @@ h2 {
   display: grid;
   margin-top: 33px;
   grid-template-columns: repeat(2, 384px);
+  gap: 20px;
 }

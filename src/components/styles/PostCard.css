@@ -3,11 +3,13 @@
   border-radius: 12px;
   position: relative;
   
-  img {
-    border-top-left-radius: 12px;
-    border-top-right-radius: 12px;
-  }
+  
+}
 
+.post-card-image {
+  max-width: 100%;
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
 }
 
 .card-bottom {
@@ -34,6 +36,7 @@
   display: flex;
   align-items: center;
   gap: 4px;
+  cursor: pointer;
   margin-top: 16px;
 }
 

@@ -2,8 +2,14 @@ import './LatestPosts.css'
 import LatestPostCard from '../../../../components/PostCard';
 import ViewAllIcon from '../../../../assets/images/view-all-icon.svg';
 import { Link } from 'react-router';
+import usePosts from '../../../../hooks/usePosts.js';
 
 function LatestPosts() {
+  const { posts, loading, error } = usePosts();
+
+  if (loading) return <p>Loading...</p>;
+  if (error) return <p>{error}</p>;
+
   return (
     <section className="latest-posts-section">
       <div className="latest-posts container">
@@ -21,7 +27,11 @@ function LatestPosts() {
         </div>
 
         <div className="latest-post-card-container">
-          <LatestPostCard />
+          {
+            posts.slice(0, 3).map(post => {
+              return posts && <LatestPostCard key={post.id} postDetails={post} />
+            })
+          }
         </div>
       </div>
     </section>

@@ -1,13 +1,13 @@
 import './styles/Date.css';
 import CalendarIcon from '../assets/images/calendar-icon.svg';
 
-function Date() {
+function Date({ date }) {
   return (
     <div className="date">
-      <img src={CalendarIcon} />
-      <span>Nov 20, 2025</span>
+      <img src={CalendarIcon} alt="Calendar" />
+      <span>{date ? date.slice(0, 10) : 'Date unavailable'}</span>
     </div>
-  )
+  );
 }
 
-export default Date
+export default Date;

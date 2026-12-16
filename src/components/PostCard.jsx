@@ -1,24 +1,26 @@
-import { Link } from 'react-router';
 import RightArrow from '../assets/images/right-link.svg';
 import Date from './Date';
+import { useNavigate } from 'react-router-dom';
 
 import './styles/PostCard.css';
-import Thumbnail from '../assets/images/thumbnail.png';
 
-function LatestPostCard() {
+function LatestPostCard({postDetails}) {
+  console.log(postDetails);
+  const {id, title, category, createdAt, excerpt, image} = postDetails;
+  const navigate = useNavigate();
   return (
     <div className="post-card">
-      <div className="category">Technology</div>
+      <div className="category">{category}</div>
 
-      <img src={Thumbnail} />
+      <img className="post-card-image" src={image} />
       <div className="card-bottom">
-        <Date />
-        <h3>The Future of Web Development</h3>
-        <p>Exploring the latest trends and technologies shaping the future of web development in 2024.</p>
-        <Link to="/post-details" className="read-more">
+        <Date date={createdAt} />
+        <h3>{title}</h3>
+        <p>{excerpt}</p>
+        <div onClick={() => navigate(`/posts/${id}`)} className="read-more">
           <span>Read More</span>
           <img src={RightArrow} alt="->" />
-        </Link>
+        </div>
       </div>
     </div>
   )

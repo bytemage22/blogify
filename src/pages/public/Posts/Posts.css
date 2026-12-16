@@ -2,4 +2,6 @@
   padding-bottom: 64px; 
   display: grid;
   grid-template-columns: repeat(3, 384px);
+  justify-content: space-between;
+  row-gap: 20px;
 }

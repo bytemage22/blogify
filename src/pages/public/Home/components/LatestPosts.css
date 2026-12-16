@@ -31,6 +31,7 @@
 .latest-post-card-container {
   display: grid;
   grid-template-columns: repeat(3, 384px);
+  justify-content: space-between;
 }
 
 .view-all {

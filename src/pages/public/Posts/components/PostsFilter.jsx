@@ -1,24 +1,30 @@
 import './PostsFilter.css';
 
-function PostsFilter() {
+function PostsFilter({ selectedCategory, setSelectedCategory }) {
+  const categories = [
+    'All',
+    'Technology',
+    'Productivity',
+    'Design'
+  ];
+
   return (
     <div className="posts-filter-section">
       <div className="posts-filter">
-        <div className="filter-option selected">
-          All
-        </div>
-        <div className="filter-option">
-          Technology
-        </div>
-        <div className="filter-option">
-          Productivity
-        </div>
-        <div className="filter-option">
-          Design
-        </div>
+        {categories.map(category => (
+          <div
+            key={category}
+            className={`filter-option ${
+              selectedCategory === category ? 'selected' : ''
+            }`}
+            onClick={() => setSelectedCategory(category)}
+          >
+            {category}
+          </div>
+        ))}
       </div>
     </div>
-  )
+  );
 }
 
 export default PostsFilter;
