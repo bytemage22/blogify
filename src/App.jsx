@@ -1,5 +1,6 @@
 import { createBrowserRouter, RouterProvider } from "react-router-dom";
 import './components/styles/general.css';
+import ProtectedRoute from "./components/ProtectedRoute";
 
 // layouts
 import PublicLayout from "./layouts/PublicLayout";
@@ -40,7 +41,11 @@ const routes = createBrowserRouter([
 
   {
     path: "/admin",
-    element: <AdminLayout />,
+    element: (
+      <ProtectedRoute>
+        <AdminLayout />
+      </ProtectedRoute>
+    ),
     children: [
       {
         index: true,

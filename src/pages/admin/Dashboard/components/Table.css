@@ -1,0 +1,120 @@
+.recent-posts {
+  width: 100%;
+  max-width: 1072px;
+  border: 1px solid #e5e5e5;
+  border-radius: 12px;
+  padding: 22px 20px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+  margin-top: 32px;
+}
+
+.table-header {
+  margin-bottom: 22px;
+}
+
+.table-header h2 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 7px;
+}
+
+.table-header p {
+  font-size: 13px;
+  color: #858585;
+}
+
+.table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  min-width: 750px;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+thead th {
+  color: #777;
+  font-size: 13px;
+  font-weight: 400;
+  padding: 14px;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+tbody td {
+  padding: 16px 14px;
+  font-size: 14px;
+  border-bottom: 1px solid #eaeaea;
+  white-space: nowrap;
+}
+
+tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.post-title {
+  font-weight: 500;
+  color: #171c2c;
+}
+
+.date {
+  color: #858585;
+  font-size: 13px;
+}
+
+.category-span {
+  display: inline-block;
+  background: #f0efff;
+  color: #5148c9;
+  font-size: 11px;
+  padding: 4px 9px;
+  border-radius: 20px;
+}
+
+.status {
+  display: inline-block;
+  font-size: 11px;
+  padding: 4px 9px;
+  border-radius: 20px;
+}
+
+.published {
+  background: #eafaf1;
+  color: #27ae60;
+}
+
+.draft {
+  background: #f3f4f6;
+  color: #777;
+}
+
+.actions {
+  text-align: right;
+}
+
+.actions a {
+  text-decoration: none;
+  font-size: 13px;
+  margin-left: 12px;
+  cursor: pointer;
+}
+
+.edit {
+  color: #5148c9;
+}
+
+.delete {
+  color: #e05252;
+}
+
+th {
+  text-align: right;
+}
+
+@media (max-width: 600px) {
+  .recent-posts {
+    padding: 18px 12px;
+  }
+}
